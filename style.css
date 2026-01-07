@@ -1,0 +1,430 @@
+* {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+    background-color: #FFFEFA;
+}
+
+/* Common Class */
+
+.btn {
+    background-color: #872BFF;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 11px 31px #8C8C8C;
+    cursor: pointer;
+    margin-right: 20px;
+    border: 1px solid #872BFF;
+    transition: all 0.5s;
+}
+
+.btn:hover {
+    background-color: white;
+    padding: 16px 32px;
+    color: black;
+}
+
+
+.btn-white:hover {
+    background-color: #872BFF;
+    padding: 16px 32px;
+    border: 1px solid #872BFF;
+    color: white;
+}
+
+
+.btn-white {
+    background-color: white;
+    padding: 16px 32px;
+    border: 1px solid #872BFF;
+    color: black;
+
+
+}
+
+
+.container {
+    width: 87.5%;
+    margin: 0px auto;
+
+}
+
+.heading {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+
+.heading h4 {
+    font-size: 24px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #872BFF;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.heading h2 {
+    font-size: 44px;
+    font-weight: bold;
+}
+
+
+.card-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.card {
+    text-align: center;
+    width: 320px;
+
+    /* border: 1px solid coral; */
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0px 4px 4px #00000025;
+    border-radius: 16px;
+
+}
+
+.card * {
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font: 24px;
+    font-weight: bolder;
+}
+
+.card p {
+    font-size: 16px;
+    color: #0D1321;
+}
+
+.card a {
+    font-weight: bold;
+    font-size: 16px;
+    color: #0D1321;
+}
+
+
+.project-card {
+    padding: 48px;
+    background-color: white;
+    border: 1px solid #872BFF;
+    border-radius: 20px;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.project-image img {
+    width: 400;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.project-content h3 {
+    font-size: 30px;
+}
+
+.project-content p {
+    color: #0E0E0E70;
+}
+
+.project-content * {
+    margin-bottom: 20px;
+}
+
+.company-card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+
+}
+
+.brand {
+    padding: 40px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    border: 1px solid #0E0E0E15;
+
+}
+
+.button-container {
+    text-align: center;
+    padding: 60px 0px;
+}
+
+
+.image-footer {
+    display: flex;
+    gap: 10px;
+}
+
+.fotter-image {
+    padding: 10px;
+}
+
+
+.hidden {
+    display: none;
+}
+
+/* common class end */
+
+#hero {
+    padding-top: 40px;
+    margin-bottom: 156px;
+    background: url(images/Hero-bg.png);
+    background-size: 500px;
+}
+
+#hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    width: 87.5%;
+    /* margin-left: auto;
+    margin-right: auto; */
+    margin: 0px auto;
+
+}
+
+#hero-content h1 {
+    font-size: 56px;
+    margin-bottom: 20px;
+}
+
+#hero-content h1 span {
+    color: #872BFF;
+}
+
+#hero-content p {
+    font-size: 18px;
+    color: #8A8A8A;
+    font-weight: 500;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+
+
+#hero-Image img {
+    width: 540px;
+    height: 612;
+    vertical-align: middle;
+}
+
+#skill,
+#project,
+#experience {
+    margin-bottom: 156px;
+
+}
+
+
+#fotter-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+#fotter {
+    border-top: 1px solid #872BFF30;
+}
+
+#hero-Image img {
+    width: 100%;
+}
+
+
+
+.project-card {
+    padding: 15px;
+}
+
+.project-content {
+    text-align: center;
+}
+
+
+/* Risponsive */
+
+/* laptop device  upto 1200 - 1023 */
+
+@media screen and (max-width:1200px) {
+
+    #hero-content h1 {
+        font-size: 30px;
+
+    }
+
+    .hero-btn {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #hero-content p {
+        font-size: 15px;
+    }
+
+}
+
+/* tablet divece upto 1024 - 767 */
+
+@media screen and (max-width:1024px) {
+
+    #hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-btn {
+
+        flex-direction: row;
+        justify-content: center;
+
+    }
+
+    #hero-Image img {
+        width: 320px;
+        height: 612;
+        vertical-align: middle;
+    }
+
+    .project-image img {
+        width: 250px;
+        height: 187.5px;
+    }
+
+    .project-content h3 {
+        font-size: 25px;
+    }
+
+    .project-content p {
+        font-size: 15px;
+    }
+
+    .card-box {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card {
+        text-align: center;
+        width: 100%;
+    }
+}
+
+/* android device landscape  upto 768 - 567*/
+
+@media screen and (max-width:768px) {
+
+    .project-card {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .card-box {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card {
+        text-align: center;
+        width: 100%;
+    }
+
+    .project-card {
+        flex-direction: column;
+    }
+
+    .project-image img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .fotter-text {
+        font-size: 10px;
+    }
+
+}
+
+
+
+/* android device potrait */
+
+@media screen and (max-width:568px) {
+    .container {
+        width: 95%;
+        margin: 0px auto;
+
+    }
+
+    .project-image img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .project-card {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card-box {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card {
+        text-align: center;
+        width: 100%;
+
+
+        padding: 10px;
+
+
+    }
+
+    .company-card {
+        flex-direction: column;
+
+    }
+
+
+    .company-card img {
+        max-width: 250px;
+        width: 100%;
+    }
+
+    #fotter-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-top: 10px;
+    }
+
+
+}
