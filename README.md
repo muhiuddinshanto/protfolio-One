@@ -8,7 +8,7 @@ A modern and responsive personal portfolio website built using HTML5 and CSS3. T
 
 You can view the live project here:
 
-[https://muhiuddinshanto.github.io/protfolio-One/]
+[https://mohiuddinshanto.github.io/protfolio-One/]
 
 ---
 
